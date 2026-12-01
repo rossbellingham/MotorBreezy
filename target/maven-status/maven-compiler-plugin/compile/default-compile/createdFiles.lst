@@ -1,0 +1,11 @@
+com\motorbreezy\model\Vehicle.class
+com\motorbreezy\calculator\BreakEvenCalculator.class
+com\motorbreezy\model\OwnershipCosts.class
+com\motorbreezy\calculator\FuelCalculator.class
+com\motorbreezy\Main.class
+com\motorbreezy\model\VehicleClass.class
+com\motorbreezy\data\VehicleBenchmarks.class
+com\motorbreezy\service\VehicleComparisonService.class
+com\motorbreezy\data\VehicleBenchmarks$1.class
+com\motorbreezy\calculator\OwnershipCalculator.class
+com\motorbreezy\model\FuelType.class

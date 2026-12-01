@@ -1,0 +1,6 @@
+package com.motorbreezy.model;
+
+public enum VehicleClass {
+    SMALL_HATCHBACK, FAMILY_HATCHBACK, SALOON, ESTATE,
+    SUV_4X4, SPORTS_CAR, PERFORMANCE_HATCHBACK, EXECUTIVE_SALOON
+}
